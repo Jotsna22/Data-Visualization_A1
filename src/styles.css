@@ -1,0 +1,96 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.mode-label {
+  margin-left: 10px;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  background: #f9fafb;
+}
+
+#chart {
+  padding: 16px 20px 24px 20px;
+}
+
+.axis text {
+  font-size: 12px;
+  fill: #000101;
+}
+.axis-title {
+  font-size: 12px;
+  fill: #040507;
+}
+
+.legend-mode {
+  font-size: 12px;
+  fill: #374151;
+}
+
+.axis-baseline {
+  stroke: #111;
+  stroke-width: 1px;
+  shape-rendering: crispEdges;
+}
+
+.axis path, .axis line {
+  stroke: #080a0b;
+}
+
+.cell {
+  cursor: pointer;
+}
+
+.cell rect.cell-bg {
+  stroke: white;
+  stroke-width: 2px;
+}
+
+.mini-line {
+  fill: none;
+  stroke-width: 1.6px;
+}
+
+.mini-line.shadow {
+  stroke: rgba(255,255,255,0.65);
+  stroke-width: 3px;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(17, 24, 39, 0.92);
+  color: white;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.25;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+.legend-title {
+  font-size: 12px;
+  fill: #374151;
+}

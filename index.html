@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HK Monthly Temperature Matrix</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Hong Kong Monthly Temperature (Last 10 Years)</h1>
+    <div class="hint">
+      Click anywhere on the chart to toggle <b>max</b> / <b>min</b> temperature.
+      <span id="modeLabel" class="mode-label"></span>
+    </div>
+  </header>
+
+  <main>
+    <div id="chart"></div>
+    <div id="tooltip" class="tooltip" style="opacity: 0;"></div>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
